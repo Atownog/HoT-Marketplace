@@ -6,6 +6,7 @@ auctions and no gold fees. Each offer says what the seller wants in return, such
 Shards, Gemstones, a Catalyst, an Orb, or a specific artifact.
 
 The window uses the Hour of Twilight "HOT MARKET" skin, with two tabs: **Browse** and **My Offer**.
+<img width="1344" height="764" alt="image_e644a1ad" src="https://github.com/user-attachments/assets/dc909a99-ebcf-40cf-9801-24651b987115" />
 
 ---
 
