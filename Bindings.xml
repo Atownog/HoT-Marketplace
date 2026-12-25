@@ -1,5 +1,0 @@
-<Bindings>
-    <Binding name="HOTM_TOGGLE" header="HOTM">
-        HoTMarket_Toggle()
-    </Binding>
-</Bindings>
