@@ -1,0 +1,8 @@
+## Interface: 30300
+## Title: Hours of Twilight Market
+## Notes: Player marketplace (Hour of Twilight skin): filters, price check, trade notifications. Type /hotm
+## Author: You
+## Version: 6.0
+## SavedVariables: HoTMarketDB
+
+HoTMarket.lua
