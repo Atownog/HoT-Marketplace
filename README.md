@@ -105,6 +105,9 @@ the offer back into the form; **Delete Offer** removes it (click twice to confir
 A small panel appears at the left of your screen (up to 5 at once) with **Invite**, **Trade**,
 **Reply**, **Sold** (reduces the quantity by one, and removes the offer when it reaches zero) and
 **X** (dismiss).
+<img width="531" height="37" alt="image" src="https://github.com/user-attachments/assets/a45e36ff-0263-4517-a966-7704565ae6fc" />
+<img width="423" height="77" alt="image" src="https://github.com/user-attachments/assets/d1020d3e-ded9-4ca4-bccc-be661de93fbe" />
+
 
 ---
 
